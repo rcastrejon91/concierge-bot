@@ -100,7 +100,7 @@ Responses contain **reply**, **suggestions**, and sometimes **action**, such as 
 
 ## Privacy, security, and limitations
 
-- Chat messages are processed for the current HTTP request only. This app does not save transcripts or send them to an AI provider.
+- The app does not persist chat transcripts on the server. In default rules-based mode, messages are not sent to an AI provider. When optional AI conversation is enabled, general conversations are sent to the configured local Ollama or hosted OpenAI endpoint, as described above.
 - Checklist items stay in the current browser's local storage. **Do not store secrets, medical records, or sensitive guest details**, particularly on shared devices.
 - The demo has **no user authentication, room verification, admin dashboard, push notifications, payment processing, property-management-system integration, email sending, or live reservations**.
 - Housekeeping and service requests are **copyable drafts only**; nothing is dispatched to hotel staff.
@@ -119,3 +119,9 @@ Responses contain **reply**, **suggestions**, and sometimes **action**, such as 
 ## License
 
 No license has been granted yet. Contact the repository owner before reusing the code outside this project.
+
+## Contact
+
+Have a project or collaboration in mind? [Contact Ricardo](https://github.com/rcastrejon91/aitaskflo-platform/issues/new?template=project-inquiry.yml). GitHub sign-in is required, and inquiries are public; keep the first message to a non-sensitive project summary.
+
+[Explore more projects](https://github.com/rcastrejon91/aitaskflo-platform)
